@@ -1,0 +1,141 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Gallery</title>
+    <style>
+        /* Gallery */
+        .gallery-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+            gap: 20px;
+            margin-top: 30px;
+        }
+
+        .gallery-item {
+            background: var(--bg-color);
+            border-radius: 5px;
+            overflow: hidden;
+            box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+            transition: transform 0.3s;
+        }
+
+        .gallery-item:hover {
+            transform: scale(1.03);
+        }
+
+        .gallery-item img {
+            width: 100%;
+            height: auto;
+        }
+
+        .gallery-item p {
+            padding: 1px;
+            height: 2px;
+            margin-top: 2px;
+            margin-bottom: 15px;
+            color: blue;
+            font-family: Verdana, Geneva, Tahoma, sans-serif;
+
+        }
+
+        h2 {
+            text-align: center;
+            color: rgb(30, 148, 152);
+            
+            
+        }
+
+        .gallery-item h5 {
+            font-size: 11px;
+            text-align: justify;
+            font-family: sans-serif;
+            /* font-style: normal;
+            cursor: pointer; */
+            text-overflow: clip;
+        }
+    </style>
+</head>
+
+<body>
+    <section id="gallery" class="section dark">
+       <span> <h2>Gallery / Projects</h2></span>
+        <div class="gallery-grid">
+            <div class="gallery-item"><img src="img/download 1.jpg" alt="Project 1" />
+                <h5>Summary:
+                    The graphic encapsulates the modern digital workspace of a programmer or development team,
+                    highlighting the core activities of writing code, deploying applications to the cloud, and
+                    meticulously testing and debugging the software for quality and functionality. The center screen
+                    prominently displays {code}, which is the universal symbol</h5>
+                <button>
+                    <p>Project 1</p>
+                </button>
+            </div>
+            <div class="gallery-item"><img src="img/download 2.jpg" alt="Project 2" />
+                <h5>Computer Science is the study of the theoretical foundations of computation and information and
+                    their implementation in systems. It includes topics like algorithm design, programming languages,
+                    software creation, and hardware architecture. Lightbulb: Symbolizes innovation, unique concepts, and
+                    problem-solving.</h5>
+                <button>
+                    <p>Project 2</p>
+                </button>
+            </div>
+            <div class="gallery-item"><img src="img/download3.png" alt="Project 3" />
+                <h5>🖼️ What is Image Processing?
+                    Image Processing is essentially the use of computers to manipulate or analyze digital images. Would
+                    you like a brief explanation of a specific project topic, such as Facial Emotion</h5>
+                <button>
+                    <p>Project 3</p>
+                </button>
+            </div>
+            <div class="gallery-item"><img src="img/images 4.jpg" alt="Project 4" />
+                <h5>Would you like a one-line definition for Artificial Intelligence (AI) instead?</h5>
+                <button>
+                    <p>Project 4</p>
+                </button>
+            </div>
+            <div class="gallery-item"><img src="img/images 5.jpg" alt="Project 1" />
+                <h5>Programming is the process of writing precise, sequential instructions for a computer to
+                    successfully execute a task.</h5>
+                <button>
+                    <p>Project 5</p>
+                </button>
+            </div>
+            <div class="gallery-item"><img src="img/download 6.jpg" alt="Project 2" />
+                <button>
+                    <p>Project 6</p>
+                </button>
+            </div>
+            <div class="gallery-item"><img src="img/html.jpg" alt="Project 3" />
+                <h5>Computer Science is the study of computation of computer systems.</h5>
+                <button>
+                    <p>Project 7</p>
+                </button>
+            </div>
+            <div class="gallery-item"><img src="img/download 7.jpg" alt="Project 4" />
+                <h5>Programming is the act logical instructions that tell a computer exactly how
+                    to perform a task.</h5>
+                <button>
+                    <p>Project 8</p>
+                </button>
+            </div>
+            <div class="gallery-item"><img src="img/download 8.jpg" alt="Project 4" />
+                <h5>
+                    Given the context of multiple images related to Programming, Computer Science Projects, and Web
+                    Development, here is a very concise, one-line definition of Programming:</h5>
+                <button>
+                    <p>Project 9</p>
+                </button>
+            </div>
+            <div class="gallery-item"><img src="img/images 9.jpg" alt="Project 4" />
+                <button>
+                    <p>Project 10</p>
+                </button>
+            </div>
+        </div>
+    </section>
+</body>
+
+</html>

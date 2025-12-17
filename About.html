@@ -1,0 +1,159 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        .about-section {
+            padding: 80px 10%;
+            background: #f8f9fa;
+        }
+
+        .about-container {
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            gap: 50px;
+            flex-wrap: wrap;
+        }
+
+        .about-left {
+            flex: 1;
+            min-width: 300px;
+        }
+
+        .about-title {
+            font-size: 38px;
+            font-weight: 700;
+            margin-bottom: 15px;
+            color: #222;
+        }
+
+        .about-intro {
+            font-size: 17px;
+            color: #555;
+            line-height: 1.7;
+            margin-bottom: 25px;
+        }
+
+        /* INFO BOX (Mission, Vision, Activities) */
+        .info-box {
+            background: #ffffff;
+            padding: 22px;
+            margin-bottom: 20px;
+            border-radius: 12px;
+            box-shadow: 0px 4px 15px rgba(0, 0, 0, 0.08);
+        }
+
+        .info-box h3 {
+            font-size: 20px;
+            margin-bottom: 8px;
+            color: #222;
+        }
+
+        .info-box p,
+        .info-box ul li {
+            font-size: 16px;
+            color: #555;
+            line-height: 1.6;
+        }
+
+        .info-box ul {
+            padding-left: 18px;
+        }
+
+        /* RIGHT IMAGE */
+        .about-right {
+            flex: 1;
+            min-width: 300px;
+            display: flex;
+            justify-content: center;
+        }
+
+        .about-right img {
+            width: 100%;
+            max-width: 420px;
+        }
+
+        /* ----- Responsive Mobile View ----- */
+        @media (max-width: 900px) {
+            .about-container {
+                flex-direction: column-reverse;
+                text-align: center;
+            }
+
+            .about-right img {
+                max-width: 350px;
+            }
+
+            .info-box ul {
+                text-align: left;
+                padding-left: 20px;
+            }
+        }
+    </style>
+</head>
+
+<body>
+
+    <section id="about" class="about-section">
+        <div class="about-container">
+
+            <!-- LEFT TEXT -->
+            <div class="about-left">
+                <h2 class="about-title">About SPI IT Club</h2>
+                <p class="about-intro">
+                    SPI IT Club is a passionate community of students who work together to grow
+                    skills in programming, technology, and real-world project development.
+                    We help students become confident and industry-ready.
+                </p>
+
+                <div class="info-box">
+                    <h3>🎯 Mission</h3>
+                    <p>To inspire and guide students to become future IT professionals through
+                        workshops, mentorship, and hands-on experience.</p>
+                </div>
+
+                <div class="info-box">
+                    <h3>🚀 Vision</h3>
+                    <p>To build the most skilled, creative and active student tech community in the region.</p>
+                </div>
+
+                <div class="info-box">
+                    <h3>💡 Activities</h3>
+                    <ul>
+                        <li>Programming Workshops</li>
+                        <li>Tech Seminars & Competitions</li>
+                        <li>Project-Based Learning</li>
+                        <li>Internship Opportunities</li>
+                    </ul>
+                </div>
+
+                <div class="info-box">
+                    <h3>🛠 Skills We Teach</h3>
+                    <ul>
+                        <li>Web Development</li>
+                        <li>C / C++ / Java / Python</li>
+                        <li>Graphic & UI/UX Design</li>
+                        <li>Problem Solving</li>
+                    </ul>
+                </div>
+            </div>
+
+            <!-- RIGHT IMAGE -->
+            <div class="about-right">
+                <img src="img/images 9.jpg" alt="Team Work">
+            </div>
+
+        </div>
+    </section>
+
+    <script>
+
+    </script>
+
+</body>
+
+</html>

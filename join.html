@@ -1,0 +1,87 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Log In Page</title>
+    <style>
+        /* Join / Login */
+        .login-container {
+            max-width: 400px;
+            margin: 0 auto;
+            /* color: plum; */
+            /* background: rgb(186, 109, 109); */
+        }
+
+        body{
+            background-color: rgb(126, 107, 126);
+        }
+
+        .login-form,
+        .register-form {
+            display: flex;
+            flex-direction: column;
+            gap: 15px;
+        }
+
+        .login-form.hide,
+        .register-form.hide {
+            display: none;
+        }
+
+        .login-container input {
+            padding: 10px;
+            border: 1px solid #ccc;
+            border-radius: 5px;
+            background: var(--bg-color);
+            color: var(--text-color);
+        }
+
+        #loginMessage {
+            margin-top: 15px;
+            color: red;
+        }
+
+        h2{
+            text-align: center;
+            color: rgb(40, 61, 40);
+        }
+
+        .login-form h3{
+            text-align: center;
+        }
+
+        .login-form p{
+            text-align: center;
+            font-size: 18px;
+            color: rgb(2, 40, 40);
+        }
+    </style>
+</head>
+
+<body>
+        <!-- <section id="join" class="section dark"> -->
+            <h2>Join / Login</h2>
+            <div class="login-container">
+                <div class="login-form">
+                    <h3>Login</h3>
+                    <input type="email" id="loginEmail" placeholder="Email" required />
+                    <input type="password" id="loginPassword" placeholder="Password" required />
+                    <button id="loginBtn" class="btn">Login</button>
+                    <p>Don't have account? <a href="#" id="toRegister">Register</a></p>
+                </div>
+                <div class="register-form hide">
+                    <h3>Register</h3>
+                    <input type="text" id="regName" placeholder="Your Name" required />
+                    <input type="email" id="regEmail" placeholder="Email" required />
+                    <input type="password" id="regPassword" placeholder="Password" required />
+                    <button id="registerBtn" class="btn">Register</button>
+                    <p>Already have account? <a href="#" id="toLogin">Login</a></p>
+                </div>
+                <p id="loginMessage"></p>
+            </div>
+        </section>
+</body>
+
+</html>
